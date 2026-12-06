@@ -11,11 +11,11 @@ namespace MiniUMS.DAL.Models
 
         [Required]
         [MaxLength(100)]
-        public string Fullname { get; set; }
+        public string Fullname { get; set; } = string.Empty;
 
         [Required]
         [MaxLength(150)]
-        public string Email { get; set; }
+        public string Email { get; set; } = string.Empty;
 
         public int DepartmentId { get; set; }
 
