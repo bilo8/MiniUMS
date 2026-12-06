@@ -14,4 +14,8 @@
     <Folder Include="Dto\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\MiniUMS.DAL\MiniUMS.DAL.csproj" />
+  </ItemGroup>
+
 </Project>

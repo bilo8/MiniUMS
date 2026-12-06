@@ -16,6 +16,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\MiniUMS.DAL\MiniUMS.DAL.csproj" />
+    <ProjectReference Include="..\MiniUMS.BLL\MiniUMS.BLL.csproj" />
   </ItemGroup>
 
 </Project>

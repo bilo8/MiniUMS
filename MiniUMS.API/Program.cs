@@ -1,9 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using MiniUMS.DAL.Data;
 using MiniUMS.DAL.Repositories;
-
-builder.Services.AddScoped<IUserRepository, UserRepository>();
-builder.Services.AddScoped<IDepartmentRepository, DepartmentRepository>();
+using MiniUMS.BLL.Mapping;
+using MiniUMS.BLL.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -19,6 +18,13 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 
 builder.Services.AddScoped<IUserRepository, UserRepository>();
 builder.Services.AddScoped<IDepartmentRepository, DepartmentRepository>();
+
+builder.Services.AddScoped<IUserRepository, UserRepository>();
+builder.Services.AddScoped<IDepartmentRepository, DepartmentRepository>();
+
+builder.Services.AddAutoMapper(cfg => { }, typeof(UserProfile));
+
+builder.Services.AddScoped<IUserService, UserService>();
 
 var app = builder.Build();
 
