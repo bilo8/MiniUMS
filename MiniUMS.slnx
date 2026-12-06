@@ -1,1 +1,5 @@
-<Solution />
+<Solution>
+  <Project Path="MiniUMS.API/MiniUMS.API.csproj" />
+  <Project Path="MiniUMS.BLL/MiniUMS.BLL.csproj" />
+  <Project Path="MiniUMS.DAL/MiniUMS.DAL.csproj" />
+</Solution>
